@@ -1,0 +1,44 @@
+.div{
+    height: 300px;
+    width: 80%;
+    display: inline-flex;
+    justify-content: space-around;
+    margin: 40px 0px 0px 90px;
+    padding: 20px;
+    color: white;
+}
+.image{
+    margin-top: 30px;
+    height: 250px;
+    width: 400px;
+    border-radius: 15px;
+}
+.line{
+    margin-top:60px;
+    height: 140px;
+    width: 3px;
+    background-color: rgb(38, 114, 246);
+    margin-left: 40px;
+}
+.contents{
+    height: 300px;
+    width: 80%;
+    margin-left: 20px;
+}
+hr{
+    color: aliceblue;
+}
+#lifecycle{
+    display: inline-flex;
+    height: 300px;
+    width: 100%;
+
+}
+.cars{
+    height: 300px;
+    width: 250px;
+    margin-left:10px ;
+}
+.style{
+    height: 35px;width: 35px;color: white;border: 2px solid white;border-radius: 100%;margin-left: 75px;background-color: wheat;color: rgb(0, 0, 96);display: flex;align-items: center;justify-content: center;margin-top:55px;
+}

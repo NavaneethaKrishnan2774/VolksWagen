@@ -1,0 +1,172 @@
+#card{
+   display: inline-flex;
+   margin-left: 100px;
+   border: 2px solid black;
+   height: 400px;
+ 
+ }
+
+
+ #virtuso{
+    height: 300px;
+    width: 250px;
+    border: 2px solid black;
+    position: relative;
+    background-image: url(images/cars/virtus.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: rgb(1, 1, 72);
+    color: whitesmoke;
+    text-align: center;
+    margin: 30px;
+}
+#virtusi{
+    height: 40px;
+    width:40px;
+    border: 2px solid black;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: 225px;
+    margin-top: 10px;
+    background-color:  rgb(1, 1, 72);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+    
+}
+#virtusi:hover{
+   background-color: white;
+    color: yellow;
+    transform: scale(1.15);
+    box-shadow: 0px 0px 15px rgba(253, 253, 253, 0.7);
+    border-color:yellow;
+}
+
+#ventoo{
+    height: 300px;
+    width: 250px;
+    border: 2px solid black;
+    position: relative;
+    background-image: url(images/cars/vento.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: rgb(37, 36, 36);
+    color: whitesmoke;
+    text-align: center;
+    margin: 30px;
+}
+#ventoi{
+    height: 40px;
+    width:40px;
+    border: 2px solid black;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: 225px;
+    margin-top: 10px;
+    background-color: rgb(37, 36, 36);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+     transition: all 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+}
+#ventoi:hover{
+   background-color: white;
+    color :rgb(1, 1, 72);
+    transform: scale(1.15);
+    box-shadow: 0px 0px 15px rgba(253, 253, 253, 0.7);
+    border-color:rgb(1, 1, 72);
+}
+#virtusi>article{
+    height: 300px;
+    width: 440px;
+    border: 2px solid black;
+}
+
+#poloo{
+    height: 300px;
+    width: 250px;
+    border: 2px solid black;
+    position: relative;
+    background-image: url(images/cars/polo.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color:rgb(189, 28, 28);
+    color: whitesmoke;
+    text-align: center;
+    margin: 30px;
+}
+#poloi{
+   height: 40px;
+    width:40px;
+    border: 2px solid black;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: 225px;
+    margin-top: 10px;
+    background-color:rgb(189, 28, 28);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+}
+#poloi:hover{
+background-color: white;
+    color:  rgb(37, 36, 36);
+    transform: scale(1.15);
+    box-shadow: 0px 0px 15px rgba(253, 253, 253, 0.7);
+    border-color:  rgb(37, 36, 36);
+}
+
+#taiguno{
+    height: 300px;
+    width: 250px;
+    border: 2px solid black;
+    position: relative;
+    background-image: url(images/cars/taigun.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color:yellow;
+    color: whitesmoke;
+    text-align: center;
+    margin: 30px;
+}
+#taiguni{
+   height: 40px;
+    width:40px;
+    border: 2px solid black;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: 225px;
+    margin-top: 10px;
+    background-color:yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+}
+
+#taiguni:hover{
+      background-color: white;
+    color: rgb(189, 28, 28);
+    transform: scale(1.15);
+    box-shadow: 0px 0px 15px rgba(253, 253, 253, 0.7);
+    border-color:rgb(189, 28, 28);
+}

@@ -1,0 +1,480 @@
+
+ #header {
+    background-color: transparent;
+    display: inline-flex;
+    justify-content: space-between;
+    width: 100%;
+    border: 2px solid white;
+    font-weight: bold;
+    background-color: rgb(38, 37, 37);
+ }
+
+ #header>h1,
+ .virtusheading {
+    background: linear-gradient(to right, rgb(46, 192, 225), rgb(66, 215, 173));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+ }
+
+.remainingheading{
+   background: linear-gradient(to right, rgb(156, 0, 0), rgb(3, 189, 136));
+   background-clip: text;
+   -webkit-text-fill-color: transparent;
+}
+ #header>nav>ul>a>li {
+    display: inline-block;
+    background: linear-gradient(to right, rgb(156, 0, 0), rgb(4, 255, 184));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-decoration: none;
+    margin: 15px;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+
+ }
+ #header>nav>ul>a>li:hover{
+   border-color: rgb(66, 215, 173);
+    transform: translateY(-5px);
+    box-shadow: 0 50px 150px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(to right, rgb(4, 255, 184), rgb(156, 0, 0));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+ }
+ marquee{
+   border: 2px  solid white;
+   background-color: black;
+   color: aliceblue;
+   padding: 8px;
+   
+ }
+
+ #virtus {
+    background-image: url(images/virtus.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 600px;
+    display: inline-block;
+    flex-wrap: wrap;
+    margin-top:0px;
+    color: wheat;
+ }
+ #virtus>h3{
+   font-size:xx-large; 
+   display: inline-block;
+ }
+ #virtus>h1{
+   font-size: xxx-large;
+   color: rgb(2, 2, 168);
+   display: inline-block;
+ }
+ #virtus>div{
+   margin: 10px 0px 0px 0px;
+   font-size: xxx-large;
+   color: aliceblue;
+   display: inline-block;
+ }
+ #virtus>a{
+   text-decoration: none;
+   margin: 0px 0px 80px 60px;
+ }
+ #virtus>a>button{
+   background-color: transparent;
+   color: white;
+   border: 2px solid white;
+   height: 50px;
+   width: 200px;
+   border-radius: 10px;
+ }
+ #virtus>a>button:hover{
+   border-color: aqua;
+   color: wheat;
+   cursor: pointer;
+ }
+
+ #intro {
+    display: inline-flex;
+    justify-content: space-evenly;
+    height: 500px;
+    width: 100%;
+    margin-top: 40px;
+
+ }
+
+ #intro>#about-div {
+    width: 500px;
+    height: fit-content;
+    margin: 15px 15px 0px 15px;
+    padding: 25px;
+    border: 2px solid black;
+    border-radius: 25px;
+    flex-wrap: wrap;
+ }
+
+ #intro>#about-div:hover{
+    border-color: rgb(66, 215, 173);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 10px rgb(66, 215, 173) ;
+ }
+ #intro>#features-div:hover{
+    border-color: rgb(66, 215, 173);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 10px rgb(66, 215, 173) ;
+ }
+
+ #intro>#about-div>#heading-para>#about-para {
+    
+    word-spacing: 30px;
+ }
+
+ #intro>#features-div {
+    width: 500px;
+    height: fit-content;
+    flex-wrap: wrap;
+    border: 2px solid black;
+    margin: 15px 15px 0px 15px;
+    border-radius: 25px;
+    padding: 23px;
+    
+ }
+
+
+ .features {
+    background: linear-gradient(to right, rgb(182, 2, 2), rgb(4, 255, 184));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+ }
+
+
+ #virtus>h1 {
+    text-align: center;
+ }
+
+
+ #virtus-content {
+    color: white;
+    text-align: center;
+ }
+
+ #reason{
+  display: flex;
+  height: 450px;
+  width: 750px;
+  border: 2px solid black;
+  margin: 0px 0px 10px 300px;
+ }
+ .reason1,.reason2{}
+.reason{
+  height: 140px;
+  width: 300px;
+  border: 4px solid rgb(161, 159, 159);
+  margin: 40px 35px 60px 35px;
+  border-radius: 10px;
+}
+ #card{
+   display: inline-flex;
+   margin: 0px 0px 0px 220px;
+   border: 2px solid black;
+   height: 400px;
+   width:auto ;
+ 
+ }
+
+
+ #virtuso{
+    height: 300px;
+    width: 250px;
+    border: 2px solid black;
+    position: relative;
+    background-image: url(images/cars/virtus.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: rgb(1, 1, 72);
+    color: whitesmoke;
+    text-align: center;
+    margin: 30px;
+}
+#virtusi{
+    height: 40px;
+    width:40px;
+    border: 2px solid black;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: 225px;
+    margin-top: 10px;
+    background-color:  rgb(1, 1, 72);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+    
+}
+#virtusi:hover{
+   background-color: white;
+    color: yellow;
+    transform: scale(1.15);
+    box-shadow: 0px 0px 15px rgba(253, 253, 253, 0.7);
+    border-color:yellow;
+}
+
+#ventoo{
+    height: 300px;
+    width: 250px;
+    border: 2px solid black;
+    position: relative;
+    background-image: url(images/cars/vento.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: rgb(37, 36, 36);
+    color: whitesmoke;
+    text-align: center;
+    margin: 30px;
+}
+#ventoi{
+    height: 40px;
+    width:40px;
+    border: 2px solid black;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: 225px;
+    margin-top: 10px;
+    background-color: rgb(37, 36, 36);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+     transition: all 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+}
+#ventoi:hover{
+   background-color: white;
+    color :rgb(1, 1, 72);
+    transform: scale(1.15);
+    box-shadow: 0px 0px 15px rgba(253, 253, 253, 0.7);
+    border-color:rgb(1, 1, 72);
+}
+
+#poloo{
+    height: 300px;
+    width: 250px;
+    border: 2px solid black;
+    position: relative;
+    background-image: url(images/cars/polo.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color:rgb(189, 28, 28);
+    color: whitesmoke;
+    text-align: center;
+    margin: 30px;
+}
+#poloi{
+   height: 40px;
+    width:40px;
+    border: 2px solid black;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: 225px;
+    margin-top: 10px;
+    background-color:rgb(189, 28, 28);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+}
+#poloi:hover{
+background-color: white;
+    color:  rgb(37, 36, 36);
+    transform: scale(1.15);
+    box-shadow: 0px 0px 15px rgba(253, 253, 253, 0.7);
+    border-color:  rgb(37, 36, 36);
+}
+
+#taiguno{
+    height: 300px;
+    width: 250px;
+    border: 2px solid black;
+    position: relative;
+    background-image: url(images/cars/taigun.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color:yellow;
+    color: whitesmoke;
+    text-align: center;
+    margin: 30px;
+}
+#taiguni{
+   height: 40px;
+    width:40px;
+    border: 2px solid black;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: 225px;
+    margin-top: 10px;
+    background-color:yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+}
+
+#taiguni:hover{
+      background-color: white;
+    color: rgb(189, 28, 28);
+    transform: scale(1.15);
+    box-shadow: 0px 0px 15px rgba(253, 253, 253, 0.7);
+    border-color:rgb(189, 28, 28);
+}
+ #category{
+   height: auto;
+   width: 95%;
+   margin: 30px 20px 0px 150px;
+   display: inline-flex;
+ }
+ #testdrive,#carbooking,#dealership,#services{
+   border: 2px solid black;
+   height: 350px;
+   width: 300px;
+  margin: 15px;
+ }
+ #testdrive{
+   background-image: url(images/cards/testdrive.png);
+   background-position: center;
+   background-size: cover;
+ }
+  #dealership{
+   background-image: url(images/cards/dealership.png);
+   background-position: center;
+   background-size: cover;
+ }
+  #carbooking{
+   background-image: url(images/cards/carboooking.png);
+   background-position: center;
+   background-size: cover;
+ }
+  #services{
+   background-image: url(images/cards/services.png);
+   background-position: center;
+   background-size: cover;
+ }
+
+ #steps{
+   display: inline-flex;
+   height: 300px;
+   width: auto;
+ }
+ .step-cards{
+   height: 270px;
+   width: 200px;
+   border: 2px solid black;
+   position: relative;
+     
+ }
+ .images{
+   border: 2px solid black;
+   height: 80px;
+   width: 80px;
+   border-radius: 100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin: 10px 0px 0px 55px;
+ }
+ .h3{
+   text-align: center;
+ }
+ .para{
+   padding: 8px;
+   word-spacing: 10px;
+   text-align: center;
+ }
+
+
+ #n1,#n2,#n3,#n4,#n5,#n6,#n7{
+   border: 2px solid black;
+   height: 25px;
+   width:25px;
+   border-radius: 100%;
+   position: absolute;
+   margin-top: 0px;
+   margin-left: 85px;
+   background-color: rgb(2, 2, 139);
+   color: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+ .black{
+  height: auto;
+  width: 100%;
+  background-color: black;
+  padding:20px 0px 20px 0px ;
+ }
+ #history{
+    display: inline-flex;
+    height: auto;
+    width: 80%;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    
+}
+#history:hover{
+    color: aqua;
+}
+#history-image{
+    height: auto;
+    width: auto;
+}
+#history-image>img{
+    height: 370px;
+    width: 300px;
+    margin: 0px;
+}
+#history-content{
+    height: auto;
+    width: auto;
+    padding: 15px;
+    padding-left: 30px;
+}
+#history-content>div>img{
+    height: 80px;
+    width: 80px;
+    display: inline-block;
+}
+#hr1{
+    display: inline-block;
+     height: 10px;
+     width: 200px;
+     background-color: rgb(57, 57, 215);
+     margin-right: 7pxpx;
+}
+#hr2{
+    display: inline-block; 
+    height: 10px;
+    width:10px;
+    background-color: blue;
+    margin-left: 5px;
+}
+#hr3{
+    display: inline-block; 
+    height: 10px;
+    width:10px;
+    background-color: rgb(68, 68, 250);
+    margin-left: 5px;
+}

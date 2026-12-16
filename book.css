@@ -1,31 +1,50 @@
-body {
+
+ body {
     background-image: url(images/booking/book.png);
     background-repeat: no-repeat;
     background-size: auto;
 }
-
-#header {
+ #header {
     background-color: transparent;
-    border: none;
-}
+    display: inline-flex;
+    justify-content: space-between;
+    width: 100%;
+    border: 2px solid white;
+    font-weight: bold;
+    background-color: rgb(38, 37, 37);
+ }
 
-#header>h1,
-.virtusheading {
-    background: linear-gradient(to right, rgb(0, 187, 228), rgb(225, 6, 6));
+ #header>h1,
+ .virtusheading {
+    background: linear-gradient(to right, rgb(46, 192, 225), rgb(66, 215, 173));
     background-clip: text;
     -webkit-text-fill-color: transparent;
-}
+ }
 
-#header>nav>ul>a>li {
+.remainingheading{
+   background: linear-gradient(to right, rgb(156, 0, 0), rgb(3, 189, 136));
+   background-clip: text;
+   -webkit-text-fill-color: transparent;
+}
+ #header>nav>ul>a>li {
     display: inline-block;
-    background: linear-gradient(to right, rgb(5, 209, 255), rgb(246, 7, 7));
+    background: linear-gradient(to right, rgb(156, 0, 0), rgb(4, 255, 184));
     background-clip: text;
     -webkit-text-fill-color: transparent;
     text-decoration: none;
     margin: 15px;
     box-sizing: border-box;
     transition: 0.3s ease;
-}
+
+ }
+ #header>nav>ul>a>li:hover{
+   border-color: rgb(66, 215, 173);
+    transform: translateY(-5px);
+    box-shadow: 0 50px 150px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(to right, rgb(4, 255, 184), rgb(156, 0, 0));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+ }
 
 #content-of-book {
     color: white;
