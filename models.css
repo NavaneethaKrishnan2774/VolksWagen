@@ -1,0 +1,80 @@
+body{
+    background: linear-gradient(to bottom,rgb(255, 255, 255),rgb(4, 181, 204));
+}
+#type {
+    height: 800px;
+    width: 90%;
+    margin: 0px 5% 0px 5%;
+}
+
+#virtus-layout {
+    border: 3px solid black;
+    height: 190px;
+    width: 60%;
+    margin: 20px 20% 10px 20%;
+    display: inline-flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+#virtus-layout:hover{
+    border-color: rgb(66, 215, 173);
+    transform: translateY(-5px);
+    box-shadow: 0 50px 150px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(to right, rgb(4, 255, 184), rgb(156, 0, 0));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+#virtus-layout>img {
+    height: 140px;
+    width: 250px;
+    margin-top: 20px;
+}
+
+h3,h1 {
+    display: inline-block;
+    margin: 10px 0px 0px 10px;
+}
+
+
+
+#polo-layout {
+    border: 3px solid black;
+    height: 190px;
+    width: 60%;
+    margin: 20px 20% 10px 20%;
+    display: inline-flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+#polo-layout>img {
+    height: 140px;
+    width: 250px;
+    margin-top: 20px;
+}
+#other{
+    display: flex;
+    height: 190px;
+    width: 60%;
+    margin: 50px 40px 0px 20%;
+    justify-content: space-evenly;
+}
+.other-cars{
+    border: 5px solid black;
+    height:210px;
+    width: 35%;
+    border: 2px solid black;
+}
+.other-cars>h1{
+    display: flex;
+    justify-content: center;
+}
+.other-cars>img{
+    height: 150px;
+    width: 200px;
+    margin-left: 30px;
+}
+a{
+    color: black;
+}
